@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0A0807">
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         BASE URL detector: hace que el sitio funcione en cualquier subpath
+         (dev: /AA-Agent/ReyGuerrero/  ·  prod: /).
+         MUST stay first thing before <link> y <script src>.
+    ═══════════════════════════════════════════════════════════════ -->
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         SEO PRIMARIO — Editar por página
+    ═══════════════════════════════════════════════════════════════ -->
+    <title>{{PAGE_TITLE}} | Rey Guerrero</title>
+    <meta name="description" content="{{PAGE_DESCRIPTION}}">
+    <meta name="author" content="Rey Guerrero">
+    <link rel="canonical" href="https://reyguerrero.co{{PAGE_PATH}}">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="{{PAGE_TITLE}} | Rey Guerrero">
+    <meta property="og:description" content="{{PAGE_DESCRIPTION}}">
+    <meta property="og:url" content="https://reyguerrero.co{{PAGE_PATH}}">
+    <meta property="og:image" content="https://reyguerrero.co/assets/img/restaurante.jpg">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="Rey Guerrero">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="{{PAGE_TITLE}} | Rey Guerrero">
+    <meta name="twitter:description" content="{{PAGE_DESCRIPTION}}">
+    <meta name="twitter:image" content="https://reyguerrero.co/assets/img/restaurante.jpg">
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         JSON-LD BASE — WebSite + Organization (siempre presente).
+         JSON-LD específico (Person, Book, Restaurant, Service…) va abajo.
+    ═══════════════════════════════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://reyguerrero.co/#website",
+                "url": "https://reyguerrero.co",
+                "name": "Rey Guerrero",
+                "description": "Cocina afro-pacífica colombiana · Bogotá · Gourmand World Cookbook Awards 2025",
+                "inLanguage": "es-CO",
+                "publisher": { "@id": "https://reyguerrero.co/#organization" }
+            },
+            {
+                "@type": "Organization",
+                "@id": "https://reyguerrero.co/#organization",
+                "name": "Rey Guerrero",
+                "url": "https://reyguerrero.co",
+                "logo": "https://reyguerrero.co/assets/logo/RG-_LOGO-LIGHT.svg",
+                "sameAs": [
+                    "https://www.instagram.com/reyguerreropg/",
+                    "https://www.facebook.com/reyguerreropg/",
+                    "https://www.tiktok.com/@reyguerreropg",
+                    "https://www.linkedin.com/in/rey-guerrero-37401170/"
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <!-- JSON-LD ESPECÍFICO DE LA PÁGINA — Reemplazar/añadir según tipo -->
+    <!--
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "...",
+        ...
+    }
+    </script>
+    -->
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+    <!-- Global CSS (design system + chrome compartido) -->
+    <link rel="stylesheet" href="assets/css/global.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/logo/RG-_ICON-LIGHT.svg">
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         PAGE-SPECIFIC CSS — Estilos exclusivos de esta página
+    ═══════════════════════════════════════════════════════════════ -->
+    <style>
+        /* Estilos únicos de la página van aquí */
+    </style>
+</head>
+
+<body>
+
+    <a href="#main" class="skip-to-content">Saltar al contenido</a>
+
+    <!-- Header propagado por scripts/sync-partials.sh — no editar entre markers -->
+    <!-- HEADER:START -->
+    {{HEADER_PLACEHOLDER}}
+    <!-- HEADER:END -->
+
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         BREADCRUMB — editar items según la jerarquía de la página
+    ═══════════════════════════════════════════════════════════════ -->
+    <nav class="breadcrumb" aria-label="Migas de pan">
+        <ol class="breadcrumb-list" itemscope itemtype="https://schema.org/BreadcrumbList">
+            <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                <a itemprop="item" href="/"><span itemprop="name">Inicio</span></a>
+                <meta itemprop="position" content="1">
+            </li>
+            <li class="breadcrumb-sep" aria-hidden="true">/</li>
+            <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"
+                aria-current="page">
+                <span itemprop="name">{{BREADCRUMB_CURRENT}}</span>
+                <meta itemprop="position" content="2">
+            </li>
+        </ol>
+    </nav>
+
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         MAIN CONTENT
+    ═══════════════════════════════════════════════════════════════ -->
+    <main id="main" class="page-main">
+
+        <section class="page-hero">
+            <span class="page-hero-overline">{{HERO_OVERLINE}}</span>
+            <h1 class="page-hero-title">{{HERO_TITLE}}</h1>
+            <p class="page-hero-lead">{{HERO_LEAD}}</p>
+        </section>
+
+        <section class="page-section">
+            <div class="prose">
+                <!-- Contenido editorial aquí -->
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer propagado por scripts/sync-partials.sh — no editar entre markers -->
+    <!-- FOOTER:START -->
+    {{FOOTER_PLACEHOLDER}}
+    <!-- FOOTER:END -->
+
+
+    <!-- Global JS (header behaviour + drawer + active nav) -->
+    <script src="assets/js/global.js" defer></script>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         PAGE-SPECIFIC JS — Behaviour exclusivo de esta página
+    ═══════════════════════════════════════════════════════════════ -->
+    <script>
+        /* JS único de la página va aquí */
+    </script>
+
+</body>
+</html>

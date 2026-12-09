@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+                            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+  <!-- LANDING -->
+  <url>
+    <loc>https://reyguerrero.co/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/ceviches.jpg</video:thumbnail_loc>
+      <video:title>Receta en video: Ceviche 7 Pecados — Rey Guerrero</video:title>
+      <video:description>El chef Rey Guerrero prepara paso a paso el Ceviche 7 Pecados, ceviche insignia de la cocina afro-pacífica colombiana.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/vid-receta-ceviche-7-pecados.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/arroces.jpg</video:thumbnail_loc>
+      <video:title>Receta en video: Arroz Putiao — Rey Guerrero</video:title>
+      <video:description>El chef Rey Guerrero cocina el Arroz Putiao, arroz tradicional del Chocó, y cuenta la historia detrás del plato.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/vid-receta-arroz-putiao.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/arroz-caamrones.jpg</video:thumbnail_loc>
+      <video:title>Receta en video: Arroz Doña Bella — Rey Guerrero</video:title>
+      <video:description>Rey Guerrero prepara el Arroz Doña Bella, un homenaje a las matronas del Pacífico colombiano, paso a paso desde su fogón.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/vid-receta-arroz-dona-bella.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/langostinos.jpg</video:thumbnail_loc>
+      <video:title>Receta en video: Langostinos Moja Calzón — Rey Guerrero</video:title>
+      <video:description>El chef Rey Guerrero prepara los Langostinos Moja Calzón, un clásico de la cocina del Pacífico colombiano.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/vid-receta-langostinos-moja-calzon.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/sancochos.jpg</video:thumbnail_loc>
+      <video:title>Receta en video: Sancocho de Gallina — Rey Guerrero</video:title>
+      <video:description>Rey Guerrero cocina el Sancocho de Gallina tradicional del Pacífico colombiano y comparte los secretos de la receta.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/vid-receta-sancocho-de-gallina.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/sopas.jpg</video:thumbnail_loc>
+      <video:title>Receta en video: Sopa 7 Potencias — Rey Guerrero</video:title>
+      <video:description>El chef Rey Guerrero prepara la Sopa 7 Potencias, la sopa de mariscos más poderosa de la cocina afro-pacífica.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/vid-receta-sopa-7-potencias.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/ecosistema-restaurante.webp</video:thumbnail_loc>
+      <video:title>El restaurante Rey Guerrero por dentro — Bogotá</video:title>
+      <video:description>Recorrido en video por el restaurante Rey Guerrero en Bogotá: el fogón, la música del Pacífico y la cocina afro-pacífica colombiana en plena faena.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/el-restaurante.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/entradas.jpg</video:thumbnail_loc>
+      <video:title>Así es un evento privado en Rey Guerrero</video:title>
+      <video:description>Video de un evento privado en el restaurante Rey Guerrero: cocina en vivo, relato cultural y menú a la medida para celebraciones y eventos corporativos en Bogotá.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/evento-en-restaurante-rey-guerrero.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/libro-presentacion-gourmand.jpg</video:thumbnail_loc>
+      <video:title>Presentación del libro Sabores de Resistencia</video:title>
+      <video:description>Presentación oficial de 'Sabores de Resistencia', el libro de Rey Guerrero premiado como mejor del mundo en los Gourmand World Cookbook Awards 2025.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/presentacion-libro-sabores-de-resistencia.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+
+  <!-- PILLAR PAGES -->
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/reyguerrero.jpg</video:thumbnail_loc>
+      <video:title>El restaurante Rey Guerrero por dentro — Bogotá</video:title>
+      <video:description>Recorrido en video por el restaurante Rey Guerrero en Bogotá: el fogón, la música del Pacífico y la cocina afro-pacífica colombiana en plena faena.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/el-restaurante.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/actividad/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/entradas.jpg</video:thumbnail_loc>
+      <video:title>Así es un evento privado en Rey Guerrero</video:title>
+      <video:description>Video de un evento privado en el restaurante Rey Guerrero: cocina en vivo, relato cultural y menú a la medida para celebraciones y eventos corporativos en Bogotá.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/evento-en-restaurante-rey-guerrero.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/libro/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/libro-presentacion-gourmand.jpg</video:thumbnail_loc>
+      <video:title>Presentación del libro Sabores de Resistencia</video:title>
+      <video:description>Presentación oficial de 'Sabores de Resistencia', el libro de Rey Guerrero premiado como mejor del mundo en los Gourmand World Cookbook Awards 2025.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/presentacion-libro-sabores-de-resistencia.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/investigacion/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- EXPERIENCIAS · 5 subpáginas (el hub /experiencias/ es un redirect noindex a /actividad/) -->
+  <url>
+    <loc>https://reyguerrero.co/experiencias/cena-privada/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/experiencias/taller-cocina-ancestral/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/experiencias/conferencia-diaspora/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/experiencias/expedicion-pacifico/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/experiencias/consultoria-cultural/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- PRENSA -->
+  <url>
+    <loc>https://reyguerrero.co/prensa/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- RESTAURANTE -->
+  <url>
+    <loc>https://reyguerrero.co/restaurante/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- MENU -->
+  <url>
+    <loc>https://reyguerrero.co/menu/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- PLATOS · satélites de /menu/ con URL propia -->
+  <url>
+    <loc>https://reyguerrero.co/menu/arroz-putiao/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <video:video>
+      <video:thumbnail_loc>https://reyguerrero.co/assets/img/arroces.webp</video:thumbnail_loc>
+      <video:title>Receta en video: Arroz Putiao — Rey Guerrero</video:title>
+      <video:description>El chef Rey Guerrero cocina el Arroz Putiao, arroz tradicional del Chocó, y cuenta la historia detrás del plato.</video:description>
+      <video:content_loc>https://reyguerrero.co/assets/video/vid-receta-arroz-putiao.mp4</video:content_loc>
+      <video:publication_date>2026-07-08</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+
+  <!-- DIPLOMACIA · 16 páginas de país (el hub /diplomacia/ es un redirect noindex a /actividad/) -->
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/suiza/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/washington/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/costa-rica/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/chile/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/peru/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/arabia-saudita/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/espana/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/paises-bajos/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/el-salvador/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/bogota/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/vietnam/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/china/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/alemania/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/belgica/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/filipinas/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/rey-guerrero/diplomacia/uruguay/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- CONTACTO -->
+  <url>
+    <loc>https://reyguerrero.co/contacto/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- LEGAL (low priority pero indexable) -->
+  <url>
+    <loc>https://reyguerrero.co/privacidad/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/terminos-reservas/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://reyguerrero.co/cookies/</loc>
+    <lastmod>2026-08-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <!-- COLOFÓN (notas de desarrollo, indexable) -->
+  <url>
+    <loc>https://reyguerrero.co/colofon/</loc>
+    <lastmod>2026-08-12</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+</urlset>

@@ -1,0 +1,16 @@
+{
+  "name": "rey-guerrero",
+  "version": "1.0.0",
+  "description": "reyguerrero.co — Protocolo SEO+GEO First c6n v2.0",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "gate:0": "node scripts/gates.mjs 0",
+    "gate:1": "node scripts/gates.mjs 1",
+    "gate:2": "node scripts/gates.mjs 2",
+    "gate:3": "node scripts/gates.mjs 3",
+    "gate:all": "node scripts/gates.mjs all",
+    "init": "node scripts/c6n-init.mjs"
+  }
+}

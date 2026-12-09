@@ -1,0 +1,25 @@
+# Videos de assets/video/: se suben a mano al cPanel (pesan decenas de MB y nunca se versionaron).
+# Nombres exactos y compresión recomendada en assets/video/README.txt.
+assets/video/*.mp4
+assets/video/*.mov
+assets/video/*.webm
+
+# Node
+node_modules/
+
+# Sistema y editores
+.DS_Store
+.AppleDouble
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Claude Code: configuración local de la máquina
+.claude/
+
+# Logs, entorno y comprimidos
+*.log
+.env
+.env.local
+*.zip

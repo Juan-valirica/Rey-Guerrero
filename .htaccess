@@ -1,0 +1,24 @@
+# ============================================================
+# Rey Guerrero — reyguerrero.co · Apache config (cPanel)
+# Alcance: SOLO redirecciones 301 reales para los hubs fusionados
+# con /actividad/. Sustituye el meta-refresh + JS (invisible para
+# crawlers sin JS) por una redirección de servidor real.
+# Protocolo c6n v2.0 § 2.2 — Fase 2 SEO+GEO.
+# ============================================================
+
+RewriteEngine On
+
+# Anclado exacto (^...$) a propósito: NO debe alcanzar las sub-páginas
+# reales que cuelgan de estas rutas (experiencias/cena-privada/,
+# rey-guerrero/diplomacia/alemania/, etc.)
+RedirectMatch 301 ^/experiencias/?$ https://reyguerrero.co/actividad/#experiencias
+RedirectMatch 301 ^/rey-guerrero/diplomacia/?$ https://reyguerrero.co/actividad/#eventos
+
+# ── Restos del WordPress anterior ───────────────────────────────────
+# /uncategorized/... hoy devuelve 404 pero SIGUE INDEXADO y rankeando
+# (posición 8 para "rey guerrero" y 6 para "restaurante rey guerrero",
+# Semrush 2026-08-11). Un 404 solo hace que Google lo suelte con el
+# tiempo y pierda la señal; un 301 la consolida en la home, que es la
+# que debería llevarse esas dos consultas de marca.
+# Aquí NO se ancla el final a propósito: barre toda la rama.
+RedirectMatch 301 ^/uncategorized(/.*)?$ https://reyguerrero.co/

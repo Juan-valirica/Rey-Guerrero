@@ -1,0 +1,89 @@
+<!--
+  ═══════════════════════════════════════════════════════════════════
+  HEADER CANÓNICO — fuente única de verdad.
+  Editá este archivo y luego corré:  bash scripts/sync-partials.sh
+  Se propaga a TODAS las páginas que tengan los markers HEADER:START/END.
+
+  ⚠ URLs internas usan un token de base que sync-partials.sh reemplaza
+     por el prefijo relativo correcto según la profundidad de cada página
+     ("", "../", "../../", ...). Así el sitio funciona en cualquier punto
+     de montaje (raíz del dominio o subcarpeta /proyectos/rey-guerrero/).
+     No usar leading slash en URLs internas.
+  ═══════════════════════════════════════════════════════════════════
+-->
+<header class="global-header" id="header">
+
+    <!-- Logo: picture element = cero doble imagen, un solo tag semántico -->
+    <a href="{{BASE}}" class="logo-container" data-home-link aria-label="Rey Guerrero — Inicio">
+        <img src="{{BASE}}assets/logo/RG-_ICON-LIGHT.svg"
+             alt="Rey Guerrero"
+             class="logo-img"
+             width="150" height="104"
+             loading="eager"
+             decoding="async">
+    </a>
+
+    <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+            <li><a href="{{BASE}}restaurante/">Restaurante</a></li>
+            <li><a href="{{BASE}}menu/">Menú</a></li>
+            <li class="nav-sep-dot" aria-hidden="true"></li>
+            <li><a href="{{BASE}}rey-guerrero/">Rey</a></li>
+            <li><a href="{{BASE}}investigacion/">Investigación</a></li>
+            <li><a href="{{BASE}}actividad/">Actividad</a></li>
+            <li class="nav-sep-dot" aria-hidden="true"></li>
+            <li><a href="{{BASE}}prensa/">Prensa</a></li>
+            <li><a href="{{BASE}}contacto/">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-ctas">
+            <a href="{{BASE}}menu/" class="btn-menu">Ver Menú</a>
+        <a href="https://wa.me/573143912998?text=Hola%2C%20me%20gustar%C3%ADa%20reservar%20una%20mesa%20en%20Rey%20Guerrero.%20Mi%20nombre%20es%3A%20___%20Fecha%3A%20___%20N%C3%BAmero%20de%20personas%3A%20___"
+           target="_blank" rel="noopener" class="btn-primary btn-reservar">Reservar</a>
+    </div>
+
+    <button class="nav-toggle" id="nav-toggle"
+            aria-label="Abrir menú de navegación"
+            aria-expanded="false"
+            aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+</header>
+
+<div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Menú de navegación móvil" aria-hidden="true" inert>
+
+    <div class="mobile-nav-head">
+        <a href="{{BASE}}" class="mobile-nav-logo-link" data-home-link aria-label="Rey Guerrero — Inicio">
+            <img src="{{BASE}}assets/logo/RG-_ICON-LIGHT.svg"
+                 alt="Rey Guerrero"
+                 class="mobile-nav-brand"
+                 width="55" height="38">
+        </a>
+        <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Cerrar menú de navegación">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        </button>
+    </div>
+
+    <a href="{{BASE}}restaurante/" class="mobile-nav-link">Restaurante</a>
+    <a href="{{BASE}}menu/" class="mobile-nav-link">Menú</a>
+    <a href="{{BASE}}rey-guerrero/" class="mobile-nav-link">Rey</a>
+    <a href="{{BASE}}investigacion/" class="mobile-nav-link">Investigación</a>
+    <a href="{{BASE}}actividad/" class="mobile-nav-link">Actividad</a>
+    <a href="{{BASE}}prensa/" class="mobile-nav-link">Prensa</a>
+    <a href="{{BASE}}contacto/" class="mobile-nav-link">Contacto</a>
+
+    <div class="mobile-nav-ctas">
+        <a href="https://wa.me/573143912998?text=Hola%2C%20me%20gustar%C3%ADa%20reservar%20una%20mesa%20en%20Rey%20Guerrero.%20Mi%20nombre%20es%3A%20___%20Fecha%3A%20___%20N%C3%BAmero%20de%20personas%3A%20___"
+           target="_blank" rel="noopener" class="btn-primary">Reservar Mesa</a>
+    </div>
+
+</nav>

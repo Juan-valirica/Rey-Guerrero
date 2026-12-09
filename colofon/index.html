@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#0A0807">
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         SEO — Colofón / Notas de desarrollo
+    ═══════════════════════════════════════════════════════════════ -->
+    <title>Notas de desarrollo | Rey Guerrero</title>
+    <meta name="description" content="Notas técnicas sobre el desarrollo de reyguerrero.co: rendimiento, accesibilidad WCAG 2.2 AA, arquitectura SEO/GEO y datos estructurados. Construido por c6n.">
+    <meta name="author" content="c6n">
+    <link rel="canonical" href="https://reyguerrero.co/colofon/">
+    <link rel="alternate" hreflang="es-CO" href="https://reyguerrero.co/colofon/">
+    <link rel="alternate" hreflang="x-default" href="https://reyguerrero.co/colofon/">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Notas de desarrollo | Rey Guerrero">
+    <meta property="og:description" content="Rendimiento, accesibilidad, arquitectura SEO/GEO y datos estructurados detrás de reyguerrero.co. Construido por c6n.">
+    <meta property="og:url" content="https://reyguerrero.co/colofon/">
+    <meta property="og:image" content="https://reyguerrero.co/assets/img/restaurante.jpg">
+    <meta property="og:locale" content="es_CO">
+    <meta property="og:site_name" content="Rey Guerrero">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Notas de desarrollo | Rey Guerrero">
+    <meta name="twitter:description" content="Rendimiento, accesibilidad, arquitectura SEO/GEO y datos estructurados detrás de reyguerrero.co. Construido por c6n.">
+    <meta name="twitter:image" content="https://reyguerrero.co/assets/img/restaurante.jpg">
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         JSON-LD BASE — WebSite + Organization (siempre presente).
+         JSON-LD específico (Person, Book, Restaurant, Service…) va abajo.
+    ═══════════════════════════════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://reyguerrero.co/#website",
+                "url": "https://reyguerrero.co",
+                "name": "Rey Guerrero",
+                "description": "Cocina afro-pacífica colombiana · Bogotá · Gourmand World Cookbook Awards 2025",
+                "inLanguage": "es-CO",
+                "publisher": { "@id": "https://reyguerrero.co/#organization" }
+            },
+            {
+                "@type": "Organization",
+                "@id": "https://reyguerrero.co/#organization",
+                "name": "Rey Guerrero",
+                "url": "https://reyguerrero.co",
+                "logo": "https://reyguerrero.co/assets/logo/RG-_LOGO-LIGHT.svg",
+                "sameAs": [
+                    "https://www.instagram.com/reyguerreropg/",
+                    "https://www.facebook.com/reyguerreropg/",
+                    "https://www.tiktok.com/@reyguerreropg",
+                    "https://www.linkedin.com/in/rey-guerrero-37401170/"
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         JSON-LD ESPECÍFICO — Colofón: WebPage + entidad c6n + Breadcrumb
+    ═══════════════════════════════════════════════════════════════ -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "WebPage",
+                "@id": "https://reyguerrero.co/colofon/#webpage",
+                "name": "Notas de desarrollo",
+                "url": "https://reyguerrero.co/colofon/",
+                "inLanguage": "es-CO",
+                "isPartOf": { "@id": "https://reyguerrero.co/#website" },
+                "about": { "@id": "https://reyguerrero.co/#website" },
+                "creator": { "@id": "https://c6n.eu/#org" },
+                "relatedLink": "https://c6n.eu/proyectos/rey-guerrero-web-marca-restaurante/",
+                "dateModified": "2026-12-07"
+            },
+            {
+                "@type": "Organization",
+                "@id": "https://c6n.eu/#org",
+                "name": "c6n",
+                "url": "https://c6n.eu/",
+                "sameAs": [
+                    "https://c6n.studio",
+                    "https://www.linkedin.com/company/c6n-ia/",
+                    "https://www.instagram.com/c6n.eu/",
+                    "https://github.com/c6n-eu",
+                    "https://www.madridinnova.es/empresas/c6n-eu/"
+                ]
+            },
+            {
+                "@type": "BreadcrumbList",
+                "@id": "https://reyguerrero.co/colofon/#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Inicio",
+                        "item": "https://reyguerrero.co/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Colofón",
+                        "item": "https://reyguerrero.co/colofon/"
+                    }
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet">
+
+    <!-- Global CSS (design system + chrome compartido) -->
+    <link rel="stylesheet" href="../assets/css/global.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="../assets/logo/RG-_ICON-LIGHT.svg">
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         PAGE-SPECIFIC CSS
+    ═══════════════════════════════════════════════════════════════ -->
+    <style>
+        .colofon-list{list-style:none;padding:0;margin:0 0 1.6em;display:flex;flex-direction:column;gap:.55em}
+        .colofon-list li{padding-left:1.3em;position:relative;color:rgba(245,241,235,.72);line-height:1.7}
+        .colofon-list li::before{content:'—';position:absolute;left:0;color:var(--color-accent-gold)}
+        .colofon-credit{margin-top:2.4em;padding-top:1.6em;border-top:1px solid var(--color-line)}
+        .colofon-credit a{color:var(--color-accent-orange);text-decoration:underline;text-underline-offset:3px}
+        .colofon-meta{font-family:var(--font-sans);font-size:.8rem;color:var(--color-text-faint);margin-top:2em}
+    </style>
+</head>
+
+<body>
+
+    <a href="#main" class="skip-to-content">Saltar al contenido</a>
+
+    <!-- Header propagado por scripts/sync-partials.sh — no editar entre markers -->
+    <!-- HEADER:START -->
+<!--
+  ═══════════════════════════════════════════════════════════════════
+  HEADER CANÓNICO — fuente única de verdad.
+  Editá este archivo y luego corré:  bash scripts/sync-partials.sh
+  Se propaga a TODAS las páginas que tengan los markers HEADER:START/END.
+
+  ⚠ URLs internas usan un token de base que sync-partials.sh reemplaza
+     por el prefijo relativo correcto según la profundidad de cada página
+     ("", "../", "../../", ...). Así el sitio funciona en cualquier punto
+     de montaje (raíz del dominio o subcarpeta /proyectos/rey-guerrero/).
+     No usar leading slash en URLs internas.
+  ═══════════════════════════════════════════════════════════════════
+-->
+<header class="global-header" id="header">
+
+    <!-- Logo: picture element = cero doble imagen, un solo tag semántico -->
+    <a href="../" class="logo-container" data-home-link aria-label="Rey Guerrero — Inicio">
+        <img src="../assets/logo/RG-_ICON-LIGHT.svg"
+             alt="Rey Guerrero"
+             class="logo-img"
+             width="150" height="104"
+             loading="eager"
+             decoding="async">
+    </a>
+
+    <nav aria-label="Navegación principal">
+        <ul class="nav-links">
+            <li><a href="../restaurante/">Restaurante</a></li>
+            <li><a href="../menu/">Menú</a></li>
+            <li class="nav-sep-dot" aria-hidden="true"></li>
+            <li><a href="../rey-guerrero/">Rey</a></li>
+            <li><a href="../investigacion/">Investigación</a></li>
+            <li><a href="../actividad/">Actividad</a></li>
+            <li class="nav-sep-dot" aria-hidden="true"></li>
+            <li><a href="../prensa/">Prensa</a></li>
+            <li><a href="../contacto/">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <div class="header-ctas">
+            <a href="../menu/" class="btn-menu">Ver Menú</a>
+        <a href="https://wa.me/573143912998?text=Hola%2C%20me%20gustar%C3%ADa%20reservar%20una%20mesa%20en%20Rey%20Guerrero.%20Mi%20nombre%20es%3A%20___%20Fecha%3A%20___%20N%C3%BAmero%20de%20personas%3A%20___"
+           target="_blank" rel="noopener" class="btn-primary btn-reservar">Reservar</a>
+    </div>
+
+    <button class="nav-toggle" id="nav-toggle"
+            aria-label="Abrir menú de navegación"
+            aria-expanded="false"
+            aria-controls="mobile-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+    </button>
+
+</header>
+
+<div class="mobile-overlay" id="mobile-overlay" aria-hidden="true"></div>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Menú de navegación móvil" aria-hidden="true" inert>
+
+    <div class="mobile-nav-head">
+        <a href="../" class="mobile-nav-logo-link" data-home-link aria-label="Rey Guerrero — Inicio">
+            <img src="../assets/logo/RG-_ICON-LIGHT.svg"
+                 alt="Rey Guerrero"
+                 class="mobile-nav-brand"
+                 width="55" height="38">
+        </a>
+        <button class="mobile-nav-close" id="mobile-nav-close" aria-label="Cerrar menú de navegación">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        </button>
+    </div>
+
+    <a href="../restaurante/" class="mobile-nav-link">Restaurante</a>
+    <a href="../menu/" class="mobile-nav-link">Menú</a>
+    <a href="../rey-guerrero/" class="mobile-nav-link">Rey</a>
+    <a href="../investigacion/" class="mobile-nav-link">Investigación</a>
+    <a href="../actividad/" class="mobile-nav-link">Actividad</a>
+    <a href="../prensa/" class="mobile-nav-link">Prensa</a>
+    <a href="../contacto/" class="mobile-nav-link">Contacto</a>
+
+    <div class="mobile-nav-ctas">
+        <a href="https://wa.me/573143912998?text=Hola%2C%20me%20gustar%C3%ADa%20reservar%20una%20mesa%20en%20Rey%20Guerrero.%20Mi%20nombre%20es%3A%20___%20Fecha%3A%20___%20N%C3%BAmero%20de%20personas%3A%20___"
+           target="_blank" rel="noopener" class="btn-primary">Reservar Mesa</a>
+    </div>
+
+</nav>
+    <!-- HEADER:END -->
+
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         BREADCRUMB
+    ═══════════════════════════════════════════════════════════════ -->
+    <nav class="breadcrumb" aria-label="Migas de pan">
+        <ol class="breadcrumb-list" itemscope itemtype="https://schema.org/BreadcrumbList">
+            <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+                <a itemprop="item" href="../"><span itemprop="name">Inicio</span></a>
+                <meta itemprop="position" content="1">
+            </li>
+            <li class="breadcrumb-sep" aria-hidden="true">/</li>
+            <li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem"
+                aria-current="page">
+                <span itemprop="name">Colofón</span>
+                <meta itemprop="position" content="2">
+            </li>
+        </ol>
+    </nav>
+
+
+    <!-- ═══════════════════════════════════════════════════════════════
+         MAIN CONTENT
+    ═══════════════════════════════════════════════════════════════ -->
+    <main id="main" class="page-main">
+
+        <section class="page-hero">
+            <span class="page-hero-overline">Colofón</span>
+            <h1 class="page-hero-title">Notas de <em>desarrollo</em></h1>
+            <p class="page-hero-lead">
+                Cómo está construido este sitio, por dentro: rendimiento, accesibilidad,
+                arquitectura de datos y quién lo hizo.
+            </p>
+        </section>
+
+        <section class="page-section">
+            <div class="prose">
+                <p>
+                    Esta página existe para dejar constancia técnica de cómo se construyó
+                    <strong>reyguerrero.co</strong> — no es parte del recorrido comercial del
+                    sitio, es una nota de autor para quien tenga curiosidad por lo que hay
+                    debajo del diseño.
+                </p>
+
+                <h2>Rendimiento</h2>
+                <p>
+                    Las imágenes se sirven en WebP con tamaño real declarado
+                    (<code>width</code>/<code>height</code>) para no mover el layout mientras
+                    cargan; solo la imagen visible al abrir cada página se marca como
+                    prioritaria, el resto carga bajo demanda. El CSS y el JavaScript propios
+                    del sitio están minificados. Las fuentes usan <code>font-display: swap</code>
+                    para que el texto nunca quede invisible mientras se descargan.
+                </p>
+
+                <h2>Accesibilidad</h2>
+                <p>
+                    El sitio se auditó contra <strong>WCAG 2.2 AA</strong> con
+                    <a href="https://github.com/dequelabs/axe-core" target="_blank" rel="noopener">axe-core</a>,
+                    el motor de pruebas automatizadas, no una revisión visual. De ahí salieron
+                    y se corrigieron, entre otros, un problema de foco de teclado en el menú
+                    móvil y áreas de toque del pie de página por debajo del mínimo
+                    recomendado. Los enlaces respetan un estado de foco visible en toda la
+                    navegación.
+                </p>
+
+                <h2>Arquitectura SEO y GEO</h2>
+                <p>
+                    Cada página indexable declara su propia URL canónica, etiquetas
+                    <code>hreflang</code> autorreferenciales, y datos estructurados
+                    (<code>schema.org</code>) coherentes entre sí: el mismo negocio, la misma
+                    persona y el mismo libro se describen con los mismos identificadores en
+                    cada página donde aparecen, con <code>BreadcrumbList</code> y
+                    <code>FAQPage</code> donde corresponde. El <code>robots.txt</code> distingue
+                    explícitamente entre rastreadores de buscadores clásicos, de citación en
+                    motores de IA y de entrenamiento. Existe además un <code>llms.txt</code> en
+                    la raíz del sitio, con un resumen fáctico pensado para que los modelos de
+                    lenguaje citen con precisión.
+                </p>
+
+                <h2>Stack</h2>
+                <ul class="colofon-list">
+                    <li>HTML5, CSS3 y JavaScript sin frameworks del lado del cliente</li>
+                    <li>Formulario de contacto con validación en servidor (PHP) y honeypot anti-spam</li>
+                    <li>Hosting cPanel, con reglas de <code>.htaccess</code> para redirecciones reales</li>
+                </ul>
+
+                <div class="colofon-credit">
+                    <h2>Quién lo construyó</h2>
+                    <p>
+                        El desarrollo estuvo a cargo de
+                        <a href="https://c6n.eu/" rel="noopener">c6n — studio digital</a>,
+                        especializado en diseño web, SEO y agentes de IA. Puedes ver más en
+                        <a href="https://c6n.eu/" rel="noopener">c6n (c6n.eu)</a>.
+                    </p>
+                </div>
+
+                <p class="colofon-meta">Última actualización: 7 de diciembre de 2026.</p>
+            </div>
+        </section>
+
+    </main>
+
+
+    <!-- Footer propagado por scripts/sync-partials.sh — no editar entre markers -->
+    <!-- FOOTER:START -->
+<!--
+  ═══════════════════════════════════════════════════════════════════
+  FOOTER CANÓNICO — fuente única de verdad.
+  Editá este archivo y luego corré:  bash scripts/sync-partials.sh
+  Se propaga a TODAS las páginas que tengan los markers FOOTER:START/END.
+  ═══════════════════════════════════════════════════════════════════
+-->
+<footer class="fat-footer" id="footer" itemscope itemtype="https://schema.org/Restaurant">
+
+    <!-- Schema.org invisible (SEO Local) -->
+    <meta itemprop="name" content="Rey Guerrero">
+    <meta itemprop="servesCuisine" content="Cocina Afro-Pacífica Colombiana">
+    <meta itemprop="priceRange" content="$$">
+    <link itemprop="url" href="https://reyguerrero.co">
+    <meta itemprop="telephone" content="+57-314-391-2998">
+
+    <div class="fat-footer-main">
+
+        <!-- COL 1: Marca + Redes -->
+        <div class="fat-col fat-col-brand">
+            <img src="../assets/logo/RG-_ICON-LIGHT.svg" alt="Rey Guerrero" class="fat-logo">
+            <p class="fat-tagline">
+                "Aquí, en este fuego,<br>
+                no solo se cocina.<br>
+                <em>Aquí se recuerda.</em>"
+            </p>
+            <p class="fat-follow-hint">Más videos, recetas del Pacífico y giras del chef en <strong>@reyguerreropg</strong>:</p>
+            <div class="fat-socials">
+                <a href="https://www.instagram.com/reyguerreropg/" target="_blank" rel="noopener" aria-label="Instagram" class="social-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <rect x="2" y="2" width="20" height="20" rx="5"/>
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+                        <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+                    </svg>
+                    Instagram
+                </a>
+                <a href="https://www.facebook.com/reyguerreropg/" target="_blank" rel="noopener" aria-label="Facebook" class="social-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+                    </svg>
+                    Facebook
+                </a>
+                <a href="https://www.tiktok.com/@reyguerreropg" target="_blank" rel="noopener" aria-label="TikTok" class="social-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/>
+                    </svg>
+                    TikTok
+                </a>
+                <a href="https://www.linkedin.com/in/rey-guerrero-37401170/" target="_blank" rel="noopener" aria-label="LinkedIn" class="social-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/>
+                        <rect x="2" y="9" width="4" height="12"/>
+                        <circle cx="4" cy="4" r="2"/>
+                    </svg>
+                    LinkedIn
+                </a>
+            </div>
+        </div>
+
+        <!-- COL 2: Contacto & Local SEO -->
+        <div class="fat-col">
+            <h3 class="fat-col-title">Visítanos</h3>
+            <address class="fat-address" itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+                <a href="https://maps.google.com/?q=Calle+77+%2314-24+Bogotá" target="_blank" rel="noopener" class="fat-address-link">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                        <circle cx="12" cy="10" r="3"/>
+                    </svg>
+                    <span>
+                        <span itemprop="streetAddress">Calle 77 #14-24</span><br>
+                        <span itemprop="addressLocality">Bogotá</span>,
+                        <span itemprop="addressCountry">Colombia</span>
+                    </span>
+                </a>
+                <div class="fat-contact-group">
+                    <a href="https://wa.me/573143912998" class="fat-contact-row" target="_blank" rel="noopener">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 1 1-7.6-7.6 8.38 8.38 0 0 1 3.8.9L21 7.5z"/>
+                        </svg>
+                        WhatsApp Reservas · 314 391 2998
+                    </a>
+                    <a href="tel:+573143912998" class="fat-contact-row" itemprop="telephone">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l.91-.91a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                        </svg>
+                        Reservas · 314 391 2998
+                    </a>
+                    <a href="tel:+573158522818" class="fat-contact-row">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M16 2v4M8 2v4M3 10h18M5 4h14a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2z"/>
+                        </svg>
+                        Eventos y prensa · 315 852 2818
+                    </a>
+                    <a href="mailto:gerencia@reyguerrero.co" class="fat-contact-row">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="4" width="20" height="16" rx="2"/>
+                            <path d="m22 7-10 5L2 7"/>
+                        </svg>
+                        gerencia@reyguerrero.co
+                    </a>
+                </div>
+            </address>
+            <div class="fat-hours" itemprop="openingHoursSpecification" itemscope itemtype="https://schema.org/OpeningHoursSpecification">
+                <link itemprop="dayOfWeek" href="https://schema.org/Monday">
+                <link itemprop="dayOfWeek" href="https://schema.org/Tuesday">
+                <link itemprop="dayOfWeek" href="https://schema.org/Wednesday">
+                <link itemprop="dayOfWeek" href="https://schema.org/Thursday">
+                <link itemprop="dayOfWeek" href="https://schema.org/Friday">
+                <link itemprop="dayOfWeek" href="https://schema.org/Saturday">
+                <link itemprop="dayOfWeek" href="https://schema.org/Sunday">
+                <h4 class="fat-hours-title">Horarios</h4>
+                <div class="hours-row"><span>Todos los días</span><span><span itemprop="opens">12:00</span> — <span itemprop="closes">17:00</span> (5:00 p.m.)</span></div>
+                <div class="hours-row hours-row--note"><span>Hora de Colombia (GMT-5)</span></div>
+            </div>
+            <a href="../restaurante/" class="fat-restaurant-link">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/>
+                    <path d="M7 2v20"/>
+                    <path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/>
+                </svg>
+                Conocé el restaurante
+                <span class="fat-restaurant-sub">El salón, la cocina abierta, la barra y la cata de viche</span>
+            </a>
+        </div>
+
+        <!-- COL 3: Prensa + Logos de medios -->
+        <div class="fat-col">
+            <h3 class="fat-col-title">Prensa &amp; RR.PP.</h3>
+            <a href="../prensa/" class="fat-press-kit" aria-label="Ir a Prensa">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                Descargar Press Kit
+                <span class="kit-size">PDF · Alta resolución</span>
+            </a>
+            <p class="fat-press-label">Menciones en prensa</p>
+            <div class="fat-media-logos">
+                <div class="media-logo">W Radio</div>
+                <div class="media-logo">Der Spiegel</div>
+                <div class="media-logo">Telepacífico</div>
+            </div>
+        </div>
+
+        <!-- COL 4: Legales -->
+        <div class="fat-col">
+            <h3 class="fat-col-title">Legal</h3>
+            <nav class="fat-legal-nav">
+                <a href="https://reyguerrero.co" target="_blank" rel="noopener">www.reyguerrero.co</a>
+                <a href="../privacidad/">Política de Privacidad</a>
+                <a href="../terminos-reservas/">Términos de Reserva</a>
+                <a href="../cookies/">Política de Cookies</a>
+            </nav>
+            <div class="fat-award-badge">
+                <svg viewBox="0 0 24 24" fill="none" style="width:28px;height:28px;">
+                    <path d="M12 15C15.3137 15 18 12.3137 18 9C18 5.68629 15.3137 3 12 3C8.68629 3 6 5.68629 6 9C6 12.3137 8.68629 15 12 15Z" fill="#C8601E"/>
+                    <path d="M8.21 13.89L7 23L12 20L17 23L15.79 13.88" stroke="#C8601E" stroke-width="1.5"/>
+                </svg>
+                <div>
+                    <p class="award-name">Gourmand Awards</p>
+                    <p class="award-year">Best in the World — 2025</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="fat-footer-bar">
+        <p>© <span data-copy-year>2026</span> Rey Guerrero · Cocina Afro-Pacífica Colombiana · Bogotá, Colombia</p>
+        <p>Hecho con fuego y memoria. <span style="color:var(--color-accent-gold)">✦</span> · <a href="../colofon/">Notas de desarrollo</a> · <a href="https://c6n.eu/" rel="noopener">Desarrollado por c6n</a></p>
+    </div>
+
+</footer>
+    <!-- FOOTER:END -->
+
+
+    <!-- Global JS (header behaviour + drawer + active nav) -->
+    <script src="../assets/js/global.js" defer></script>
+
+</body>
+</html>

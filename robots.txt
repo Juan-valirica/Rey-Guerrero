@@ -1,0 +1,73 @@
+# ═══════════════════════════════════════════════════════════════════
+# REY GUERRERO · robots.txt
+# Cocina Afro-Pacífica Colombiana · Bogotá
+# ═══════════════════════════════════════════════════════════════════
+
+User-agent: *
+Allow: /
+
+# /gracias/ NO se bloquea aquí: ya sirve `noindex, nofollow` inline.
+# Disallow + noindex en la misma ruta son mutuamente excluyentes — si el
+# crawler no puede entrar, nunca lee el noindex y la página puede quedar
+# indexada igual. Un solo mecanismo: se permite el rastreo, se desindexa
+# con la etiqueta. (Protocolo c6n v2.0 § 2.3)
+
+# Recursos internos del proyecto — sin noindex competidor, sin conflicto
+Disallow: /_template/
+Disallow: /scripts/
+Disallow: /api/
+
+# ── Buscadores clásicos ──────────────────────────────────────────────
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# ── GEO (Generative Engine Optimization) ────────────────────────────
+# Política abierta: queremos que los motores de respuesta (ChatGPT,
+# Claude, Perplexity, Gemini…) conozcan y citen a Rey Guerrero cuando
+# alguien pregunte por cocina del Pacífico colombiano en Bogotá.
+
+# CITACIÓN — motores de búsqueda con IA. Bloquear esto = no salir citado.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Navegación iniciada por el usuario dentro del chat
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# ENTRENAMIENTO — decisión del cliente: política abierta (ver cabecera).
+# Pendiente de firma formal — ver .protocolo/02-seo-geo.md § 2.6
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+# Resumen del sitio para LLMs
+# https://reyguerrero.co/llms.txt
+
+# Sitemap
+Sitemap: https://reyguerrero.co/sitemap.xml
